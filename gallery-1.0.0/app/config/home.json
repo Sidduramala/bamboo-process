@@ -1,0 +1,75 @@
+{
+  "hero": {
+    "title": "Sustainable Bamboo Products for Everyday Living",
+    "subtitle": "Premium bamboo shirts, mats, footwear, and brooms crafted for comfort, quality, and a greener future.",
+    "description": "Bamboo Process is an eco-friendly company that manufactures and sells premium bamboo products. Our mission is to provide sustainable, durable, and environmentally friendly alternatives for everyday use.",
+    "cta": {
+      "primary": "Explore Products",
+      "secondary": "Contact Us"
+    },
+    "backgroundImage": "/images/gallery-cover-work.jpg"
+  },
+  "featuredCollections": [
+    {
+      "id": "shirts",
+      "title": "Bamboo Shirts",
+      "description": "Soft, breathable, moisture-wicking shirts made from sustainable bamboo fiber.",
+      "image": "/images/gallery/nature/nature_1.jpg",
+      "link": "/gallery/shirts"
+    },
+    {
+      "id": "mats",
+      "title": "Bamboo Mats",
+      "description": "Natural, durable, and elegant mats perfect for home and outdoor use.",
+      "image": "/images/gallery/nature/nature_2.jpg",
+      "link": "/gallery/mats"
+    },
+    {
+      "id": "footwear",
+      "title": "Bamboo Footwear",
+      "description": "Lightweight, stylish, and comfortable footwear crafted with eco-friendly bamboo.",
+      "image": "/images/gallery/nature/nature_3.jpg",
+      "link": "/gallery/footwear"
+    }
+  ],
+  "services": [
+    {
+      "id": "sustainable",
+      "title": "Sustainable Materials",
+      "description": "100% responsibly harvested bamboo – fast-growing and renewable.",
+      "icon": "leaf"
+    },
+    {
+      "id": "quality",
+      "title": "Premium Quality",
+      "description": "Every product undergoes strict quality inspection for durability and comfort.",
+      "icon": "star"
+    },
+    {
+      "id": "eco",
+      "title": "Eco-Friendly Manufacturing",
+      "description": "Low-impact processes that protect the environment at every stage.",
+      "icon": "globe"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "testimonial-1",
+      "content": "The bamboo shirts are incredibly soft and keep me cool all day. Best eco-friendly clothing I’ve ever owned!",
+      "author": "Priya Sharma",
+      "role": "Regular Customer, Hyderabad"
+    },
+    {
+      "id": "testimonial-2",
+      "content": "We switched our office mats to Bamboo Process. They look premium, clean easily, and feel great underfoot.",
+      "author": "Rajesh Kumar",
+      "role": "Office Manager"
+    },
+    {
+      "id": "testimonial-3",
+      "content": "Lightweight bamboo footwear that lasts. Stylish enough for daily wear and truly sustainable. Highly recommend!",
+      "author": "Ananya Reddy",
+      "role": "Fashion Enthusiast"
+    }
+  ]
+}

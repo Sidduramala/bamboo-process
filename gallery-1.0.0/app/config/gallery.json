@@ -1,0 +1,444 @@
+{
+  "categories": {
+    "shirts": {
+      "title": "Bamboo Shirts",
+      "description": "Soft, breathable, moisture-wicking shirts crafted from premium bamboo fiber for everyday comfort and sustainability.",
+      "detail": "Discover our range of eco-friendly bamboo shirts designed for softness, breathability, and long-lasting comfort.",
+      "albums": [
+        {
+          "id": "shirts-classic",
+          "title": "Classic Bamboo Shirts",
+          "description": "Soft • Breathable • Eco-Friendly",
+          "detail": "Everyday shirts made from natural bamboo fiber. Moisture-wicking and exceptionally comfortable.",
+          "coverImage": "/images/gallery/nature/nature_1.jpg",
+          "photoCount": 4,
+          "createdAt": "2024-03-15",
+          "photos": [
+            {
+              "id": "shirts-1-1",
+              "url": "/images/gallery/nature/nature_1.jpg",
+              "title": "Classic Fit Shirt",
+              "description": "Soft and breathable bamboo shirt for daily wear"
+            },
+            {
+              "id": "shirts-1-2",
+              "url": "/images/gallery/nature/nature_2.jpg",
+              "title": "Moisture-Wicking Shirt",
+              "description": "Keeps you cool and dry throughout the day"
+            },
+            {
+              "id": "shirts-1-3",
+              "url": "/images/gallery/nature/nature_3.jpg",
+              "title": "Eco Casual Shirt",
+              "description": "Sustainable style with premium bamboo comfort"
+            },
+            {
+              "id": "shirts-1-4",
+              "url": "/images/gallery/nature/nature_4.jpg",
+              "title": "Lightweight Bamboo Tee",
+              "description": "Ultra-soft bamboo fabric perfect for warm climates"
+            }
+          ]
+        },
+        {
+          "id": "shirts-premium",
+          "title": "Premium Collection",
+          "description": "Elevated bamboo shirts with superior finish",
+          "coverImage": "/images/gallery/nature/nature_5.jpg",
+          "photoCount": 4,
+          "createdAt": "2024-03-14",
+          "photos": [
+            {
+              "id": "shirts-2-1",
+              "url": "/images/gallery/nature/nature_5.jpg",
+              "title": "Premium Bamboo Shirt",
+              "description": "Luxuriously soft with refined detailing"
+            },
+            {
+              "id": "shirts-2-2",
+              "url": "/images/gallery/nature/nature_6.jpg",
+              "title": "Formal Bamboo Shirt",
+              "description": "Elegant option for work and formal occasions"
+            },
+            {
+              "id": "shirts-2-3",
+              "url": "/images/gallery/nature/nature_7.jpg",
+              "title": "Breathable Dress Shirt",
+              "description": "All-day comfort with natural temperature regulation"
+            },
+            {
+              "id": "shirts-2-4",
+              "url": "/images/gallery/nature/nature_8.jpg",
+              "title": "Signature Bamboo Shirt",
+              "description": "Our best-selling premium bamboo shirt"
+            }
+          ]
+        },
+        {
+          "id": "shirts-casual",
+          "title": "Casual Wear",
+          "description": "Relaxed bamboo shirts for everyday living",
+          "coverImage": "/images/gallery/nature/nature_9.jpg",
+          "photoCount": 4,
+          "createdAt": "2024-03-13",
+          "photos": [
+            {
+              "id": "shirts-3-1",
+              "url": "/images/gallery/nature/nature_9.jpg",
+              "title": "Casual Bamboo Polo",
+              "description": "Easy style with superior softness"
+            },
+            {
+              "id": "shirts-3-2",
+              "url": "/images/gallery/nature/nature_10.jpg",
+              "title": "Relaxed Fit Tee",
+              "description": "Lightweight and perfect for casual days"
+            },
+            {
+              "id": "shirts-3-3",
+              "url": "/images/gallery/nature/nature_11.jpg",
+              "title": "Weekend Bamboo Shirt",
+              "description": "Comfort-first design for relaxed living"
+            },
+            {
+              "id": "shirts-3-4",
+              "url": "/images/gallery/nature/nature_12.jpg",
+              "title": "Everyday Bamboo Essential",
+              "description": "Your new daily go-to shirt"
+            }
+          ]
+        }
+      ]
+    },
+    "mats": {
+      "title": "Bamboo Mats",
+      "description": "Natural, durable, waterproof, and elegant bamboo mats for home and commercial use.",
+      "detail": "Handcrafted bamboo mats that combine natural beauty with practical durability.",
+      "albums": [
+        {
+          "id": "mats-yoga",
+          "title": "Yoga & Wellness Mats",
+          "description": "Natural • Durable • Easy to Clean",
+          "detail": "Premium bamboo mats ideal for yoga, meditation, and wellness spaces.",
+          "coverImage": "/images/gallery/urban/urban_1.jpg",
+          "photoCount": 4,
+          "createdAt": "2024-03-15",
+          "photos": [
+            {
+              "id": "mats-1-1",
+              "url": "/images/gallery/urban/urban_1.jpg",
+              "title": "Classic Bamboo Yoga Mat",
+              "description": "Natural surface with excellent grip and durability"
+            },
+            {
+              "id": "mats-1-2",
+              "url": "/images/gallery/urban/urban_2.jpg",
+              "title": "Premium Wellness Mat",
+              "description": "Elegant design for modern homes and studios"
+            },
+            {
+              "id": "mats-1-3",
+              "url": "/images/gallery/urban/urban_3.jpg",
+              "title": "Waterproof Bamboo Mat",
+              "description": "Easy to clean and resistant to moisture"
+            },
+            {
+              "id": "mats-1-4",
+              "url": "/images/gallery/urban/urban_4.jpg",
+              "title": "Travel Yoga Mat",
+              "description": "Lightweight yet strong for on-the-go practice"
+            }
+          ]
+        },
+        {
+          "id": "mats-home",
+          "title": "Home & Living Mats",
+          "description": "Elegant bamboo mats for everyday spaces",
+          "coverImage": "/images/gallery/urban/urban_5.jpg",
+          "photoCount": 4,
+          "createdAt": "2024-03-14",
+          "photos": [
+            {
+              "id": "mats-2-1",
+              "url": "/images/gallery/urban/urban_5.jpg",
+              "title": "Living Room Mat",
+              "description": "Natural elegance for modern interiors"
+            },
+            {
+              "id": "mats-2-2",
+              "url": "/images/gallery/urban/urban_6.jpg",
+              "title": "Dining Area Mat",
+              "description": "Durable and easy to maintain"
+            },
+            {
+              "id": "mats-2-3",
+              "url": "/images/gallery/urban/urban_7.jpg",
+              "title": "Balcony & Outdoor Mat",
+              "description": "Weather-resistant bamboo for outdoor use"
+            },
+            {
+              "id": "mats-2-4",
+              "url": "/images/gallery/urban/urban_8.jpg",
+              "title": "Entryway Mat",
+              "description": "Stylish first impression with natural materials"
+            }
+          ]
+        },
+        {
+          "id": "mats-commercial",
+          "title": "Commercial Mats",
+          "description": "Heavy-duty bamboo mats for offices and businesses",
+          "coverImage": "/images/gallery/urban/urban_9.jpg",
+          "photoCount": 4,
+          "createdAt": "2024-03-13",
+          "photos": [
+            {
+              "id": "mats-3-1",
+              "url": "/images/gallery/urban/urban_9.jpg",
+              "title": "Office Floor Mat",
+              "description": "Professional look with long-lasting performance"
+            },
+            {
+              "id": "mats-3-2",
+              "url": "/images/gallery/urban/urban_10.jpg",
+              "title": "Reception Area Mat",
+              "description": "Elegant and durable for high-traffic spaces"
+            },
+            {
+              "id": "mats-3-3",
+              "url": "/images/gallery/urban/urban_11.jpg",
+              "title": "Studio Mat",
+              "description": "Perfect for yoga studios and wellness centers"
+            },
+            {
+              "id": "mats-3-4",
+              "url": "/images/gallery/urban/urban_12.jpg",
+              "title": "Commercial Grade Mat",
+              "description": "Built for daily professional use"
+            }
+          ]
+        }
+      ]
+    },
+    "footwear": {
+      "title": "Bamboo Footwear",
+      "description": "Lightweight, comfortable, stylish, and sustainable bamboo footwear for modern living.",
+      "detail": "Experience the perfect blend of comfort, style, and eco-conscious design.",
+      "albums": [
+        {
+          "id": "footwear-casual",
+          "title": "Casual Bamboo Footwear",
+          "description": "Lightweight • Comfortable • Stylish",
+          "detail": "Everyday footwear that feels light and looks modern.",
+          "coverImage": "/images/gallery/travel/travel_1.jpg",
+          "photoCount": 4,
+          "createdAt": "2024-03-15",
+          "photos": [
+            {
+              "id": "footwear-1-1",
+              "url": "/images/gallery/travel/travel_1.jpg",
+              "title": "Bamboo Slip-Ons",
+              "description": "Effortless style with all-day comfort"
+            },
+            {
+              "id": "footwear-1-2",
+              "url": "/images/gallery/travel/travel_2.jpg",
+              "title": "Casual Bamboo Sneakers",
+              "description": "Lightweight and breathable for daily wear"
+            },
+            {
+              "id": "footwear-1-3",
+              "url": "/images/gallery/travel/travel_3.jpg",
+              "title": "Eco Walkers",
+              "description": "Sustainable footwear with modern design"
+            },
+            {
+              "id": "footwear-1-4",
+              "url": "/images/gallery/travel/travel_4.jpg",
+              "title": "Weekend Bamboo Shoes",
+              "description": "Comfort-first design for relaxed days"
+            }
+          ]
+        },
+        {
+          "id": "footwear-lifestyle",
+          "title": "Lifestyle Collection",
+          "description": "Stylish bamboo footwear for every occasion",
+          "coverImage": "/images/gallery/travel/travel_5.jpg",
+          "photoCount": 4,
+          "createdAt": "2024-03-14",
+          "photos": [
+            {
+              "id": "footwear-2-1",
+              "url": "/images/gallery/travel/travel_5.jpg",
+              "title": "Urban Bamboo Shoes",
+              "description": "City-ready style with natural materials"
+            },
+            {
+              "id": "footwear-2-2",
+              "url": "/images/gallery/travel/travel_6.jpg",
+              "title": "Minimalist Bamboo Footwear",
+              "description": "Clean design meets sustainable craftsmanship"
+            },
+            {
+              "id": "footwear-2-3",
+              "url": "/images/gallery/travel/travel_7.jpg",
+              "title": "All-Day Comfort Shoes",
+              "description": "Designed for long hours of wear"
+            },
+            {
+              "id": "footwear-2-4",
+              "url": "/images/gallery/travel/travel_8.jpg",
+              "title": "Signature Bamboo Pair",
+              "description": "Our most popular lifestyle footwear"
+            }
+          ]
+        },
+        {
+          "id": "footwear-outdoor",
+          "title": "Outdoor & Travel",
+          "description": "Durable bamboo footwear for adventure",
+          "coverImage": "/images/gallery/travel/travel_9.jpg",
+          "photoCount": 4,
+          "createdAt": "2024-03-13",
+          "photos": [
+            {
+              "id": "footwear-3-1",
+              "url": "/images/gallery/travel/travel_9.jpg",
+              "title": "Trail Bamboo Shoes",
+              "description": "Lightweight support for outdoor paths"
+            },
+            {
+              "id": "footwear-3-2",
+              "url": "/images/gallery/travel/travel_10.jpg",
+              "title": "Travel Friendly Footwear",
+              "description": "Packable, durable, and comfortable"
+            },
+            {
+              "id": "footwear-3-3",
+              "url": "/images/gallery/travel/travel_11.jpg",
+              "title": "Adventure Bamboo Shoes",
+              "description": "Ready for both city and nature"
+            },
+            {
+              "id": "footwear-3-4",
+              "url": "/images/gallery/travel/travel_12.jpg",
+              "title": "Explorer Series",
+              "description": "Built for movement and sustainability"
+            }
+          ]
+        }
+      ]
+    },
+    "brooms": {
+      "title": "Bamboo Brooms",
+      "description": "Strong bamboo handle, eco-friendly, long-lasting, and perfect for home and commercial use.",
+      "detail": "Traditional craftsmanship meets modern durability in our range of bamboo brooms.",
+      "albums": [
+        {
+          "id": "brooms-home",
+          "title": "Home Cleaning Brooms",
+          "description": "Strong Bamboo Handle • Long Lasting",
+          "detail": "Perfect for daily household cleaning with natural materials.",
+          "coverImage": "/images/gallery/architecture/architecture_1.jpg",
+          "photoCount": 4,
+          "createdAt": "2024-03-15",
+          "photos": [
+            {
+              "id": "brooms-1-1",
+              "url": "/images/gallery/architecture/architecture_1.jpg",
+              "title": "Classic Bamboo Broom",
+              "description": "Strong handle and durable bristles for everyday use"
+            },
+            {
+              "id": "brooms-1-2",
+              "url": "/images/gallery/architecture/architecture_2.jpg",
+              "title": "Lightweight Home Broom",
+              "description": "Easy to handle and highly effective"
+            },
+            {
+              "id": "brooms-1-3",
+              "url": "/images/gallery/architecture/architecture_3.jpg",
+              "title": "Indoor Bamboo Broom",
+              "description": "Gentle yet thorough cleaning for floors"
+            },
+            {
+              "id": "brooms-1-4",
+              "url": "/images/gallery/architecture/architecture_4.jpg",
+              "title": "Multi-Purpose Broom",
+              "description": "Ideal for both indoor and light outdoor cleaning"
+            }
+          ]
+        },
+        {
+          "id": "brooms-commercial",
+          "title": "Commercial Grade Brooms",
+          "description": "Heavy-duty bamboo brooms for professional use",
+          "coverImage": "/images/gallery/architecture/architecture_5.jpg",
+          "photoCount": 4,
+          "createdAt": "2024-03-14",
+          "photos": [
+            {
+              "id": "brooms-2-1",
+              "url": "/images/gallery/architecture/architecture_5.jpg",
+              "title": "Heavy Duty Bamboo Broom",
+              "description": "Built for commercial and industrial spaces"
+            },
+            {
+              "id": "brooms-2-2",
+              "url": "/images/gallery/architecture/architecture_6.jpg",
+              "title": "Warehouse Broom",
+              "description": "Extra-strong handle and dense bristles"
+            },
+            {
+              "id": "brooms-2-3",
+              "url": "/images/gallery/architecture/architecture_7.jpg",
+              "title": "Office & Facility Broom",
+              "description": "Professional cleaning performance"
+            },
+            {
+              "id": "brooms-2-4",
+              "url": "/images/gallery/architecture/architecture_8.jpg",
+              "title": "Industrial Bamboo Broom",
+              "description": "Maximum durability for tough environments"
+            }
+          ]
+        },
+        {
+          "id": "brooms-traditional",
+          "title": "Traditional Craft Brooms",
+          "description": "Handcrafted bamboo brooms with classic design",
+          "coverImage": "/images/gallery/architecture/architecture_9.jpg",
+          "photoCount": 4,
+          "createdAt": "2024-03-13",
+          "photos": [
+            {
+              "id": "brooms-3-1",
+              "url": "/images/gallery/architecture/architecture_9.jpg",
+              "title": "Handcrafted Bamboo Broom",
+              "description": "Traditional techniques with modern strength"
+            },
+            {
+              "id": "brooms-3-2",
+              "url": "/images/gallery/architecture/architecture_10.jpg",
+              "title": "Artisan Bamboo Broom",
+              "description": "Beautifully finished for home display and use"
+            },
+            {
+              "id": "brooms-3-3",
+              "url": "/images/gallery/architecture/architecture_11.jpg",
+              "title": "Village Style Broom",
+              "description": "Authentic design with superior longevity"
+            },
+            {
+              "id": "brooms-3-4",
+              "url": "/images/gallery/architecture/architecture_12.jpg",
+              "title": "Heritage Bamboo Broom",
+              "description": "Timeless craftsmanship meets eco-friendly materials"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
